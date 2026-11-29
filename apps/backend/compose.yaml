@@ -1,7 +1,7 @@
 services:
   pgsql:
     container_name: '${APP_NAME}_pgsql'
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     environment:
       POSTGRES_DB: '${DB_DATABASE}'
       POSTGRES_USER: '${DB_USER}'
