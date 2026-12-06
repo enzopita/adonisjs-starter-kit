@@ -30,15 +30,15 @@
   "devDependencies": {
     "@monorepo/backend": "workspace:*",
     "@tailwindcss/vite": "^4",
-    "@tanstack/react-router-devtools": "^1.167.3",
-    "@tanstack/router-cli": "^1.168.0",
-    "@tanstack/router-plugin": "^1.169.0",
+    "@tanstack/react-router-devtools": "^1.167.4",
+    "@tanstack/router-cli": "^1.168.1",
+    "@tanstack/router-plugin": "^1.170.0",
     "@types/node": "catalog:",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
-    "@vitejs/plugin-react": "^6.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "tailwindcss": "catalog:",
     "typescript": "catalog:",
-    "vite": "^8.3.8"
+    "vite": "^8.4.1"
   }
 }
