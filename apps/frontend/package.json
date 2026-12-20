@@ -14,7 +14,7 @@
     "@tanstack/react-form": "catalog:",
     "@tanstack/react-query": "catalog:",
     "@tanstack/react-query-devtools": "catalog:",
-    "@tanstack/react-router": "^1.170.46",
+    "@tanstack/react-router": "^1.171.0",
     "@tuyau/core": "catalog:",
     "@tuyau/react-query": "catalog:",
     "intl-messageformat": "catalog:",
@@ -30,15 +30,15 @@
   "devDependencies": {
     "@monorepo/backend": "workspace:*",
     "@tailwindcss/vite": "^4",
-    "@tanstack/react-router-devtools": "^1.167.3",
-    "@tanstack/router-cli": "^1.168.0",
-    "@tanstack/router-plugin": "^1.169.0",
+    "@tanstack/react-router-devtools": "^1.167.5",
+    "@tanstack/router-cli": "^1.168.2",
+    "@tanstack/router-plugin": "^1.170.1",
     "@types/node": "catalog:",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
-    "@vitejs/plugin-react": "^6.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "tailwindcss": "catalog:",
     "typescript": "catalog:",
-    "vite": "^8.3.8"
+    "vite": "^8.4.4"
   }
 }
